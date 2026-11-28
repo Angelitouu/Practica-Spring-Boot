@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PeluchilandiaApplication<peluchilandia>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.productos.peluchilandia.PeluchilandiaApplication",
+            "projectName": "peluchilandia",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
